@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Geminivirus Observatory · 국립경국대학교 바이러스학연구실</title>
+  <link rel="canonical" href="https://gknu-geminivirus-observatory.still-bead-2421.chatgpt.site/">
+  <script>
+    const destination = new URL("https://gknu-geminivirus-observatory.still-bead-2421.chatgpt.site/");
+    const incoming = new URL(window.location.href);
+    const sections = ["#relationships", "#keywords", "#countries", "#researchers"];
+    if (sections.includes(incoming.hash) || incoming.searchParams.has("paper") || incoming.searchParams.has("researcher")) {
+      destination.pathname = "/insights";
+    }
+    destination.search = incoming.search;
+    destination.hash = incoming.hash;
+    window.location.replace(destination.href);
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url=https://gknu-geminivirus-observatory.still-bead-2421.chatgpt.site/"></noscript>
+</head>
+<body>
+  <p><a href="https://gknu-geminivirus-observatory.still-bead-2421.chatgpt.site/">제미니바이러스 논문 색인 열기 · <span lang="en">Open Geminivirus Observatory</span></a></p>
+</body>
+</html>
