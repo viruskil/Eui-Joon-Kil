@@ -1,0 +1,2 @@
+data/papers.csv -text whitespace=cr-at-eol
+data/papers.json text eol=lf

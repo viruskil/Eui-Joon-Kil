@@ -2,23 +2,139 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#102f29">
+  <meta name="description" content="국립경국대학교 바이러스학연구실이 제공하는 2020년부터 게재된 제미니바이러스과 연구 논문 색인. A bilingual Geminiviridae literature index from Gyeongkuk National University.">
   <title>Geminivirus Observatory · 국립경국대학교 바이러스학연구실</title>
-  <link rel="canonical" href="https://gknu-geminivirus-observatory.still-bead-2421.chatgpt.site/">
+  <link rel="canonical" href="https://viruskil.github.io/Eui-Joon-Kil/geminivirus/">
   <script>
-    const destination = new URL("https://gknu-geminivirus-observatory.still-bead-2421.chatgpt.site/");
-    const incoming = new URL(window.location.href);
-    const sections = ["#relationships", "#keywords", "#countries", "#researchers"];
-    if (sections.includes(incoming.hash) || incoming.searchParams.has("paper") || incoming.searchParams.has("researcher")) {
-      destination.pathname = "/insights";
+    const bookmark = new URL(location.href);
+    if (["#relationships", "#keywords", "#countries", "#researchers"].includes(bookmark.hash) ||
+        bookmark.searchParams.has("paper") || bookmark.searchParams.has("researcher")) {
+      location.replace(new URL("insights/" + bookmark.search + bookmark.hash, document.baseURI));
     }
-    destination.search = incoming.search;
-    destination.hash = incoming.hash;
-    window.location.replace(destination.href);
   </script>
-  <noscript><meta http-equiv="refresh" content="0; url=https://gknu-geminivirus-observatory.still-bead-2421.chatgpt.site/"></noscript>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
 </head>
 <body>
-  <p><a href="https://gknu-geminivirus-observatory.still-bead-2421.chatgpt.site/">제미니바이러스 논문 색인 열기 · <span lang="en">Open Geminivirus Observatory</span></a></p>
+  <a href="#archive" class="skip" data-i="skip">논문 목록으로 이동</a>
+  <header class="masthead">
+    <div class="wrap topbar">
+      <a class="wordmark" href="#top" aria-label="Geminivirus Observatory">
+        <span class="mark" aria-hidden="true"><b></b><b></b></span>
+        <span><strong data-i="lab">바이러스학연구실</strong><small data-i="univ">국립경국대학교</small></span>
+      </a>
+      <nav aria-label="메인 메뉴" id="main-nav">
+        <a href="#archive" data-i="navArchive">논문 색인</a>
+        <a href="insights/" data-i="navInsights">연구 동향</a>
+        <a href="insights/#researchers" data-i="navResearchers">연구자</a>
+        <a href="#data" data-i="navData">데이터·인용</a>
+        <a href="#" class="lab-link" target="_blank" rel="noopener noreferrer" hidden><span data-i="navLab">연구실</span><i class="external" aria-hidden="true"></i></a>
+      </nav>
+      <div class="languages" id="languages" role="group" aria-label="언어">
+        <button type="button" lang="ko" data-lang="ko" aria-pressed="true">KO</button>
+        <button type="button" lang="en" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-name">
+      <div class="wrap hero-inner">
+        <div class="intro">
+          <p class="family"><span></span><i>Geminiviridae</i></p>
+          <h1 id="hero-name" lang="en">Geminivirus<br><em>Observatory</em></h1>
+          <p class="deck" data-i="deck">2020년 1월 1일부터 게재된 제미니바이러스과 논문과 주요 연구 결과를 한국어와 영어로 살펴보세요.</p>
+        </div>
+        <figure class="art">
+          <canvas id="capsid" aria-hidden="true"></canvas>
+          <figcaption><span aria-hidden="true"></span><span data-i="caption">제미니바이러스의 쌍구형 캡시드 모식도</span></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="metrics" aria-label="색인 현황" id="metrics">
+      <div class="wrap stats">
+        <div class="stat"><strong id="num-papers">–</strong><span data-i="papersMetric">수록 논문</span></div>
+        <div class="stat"><strong id="num-journals">–</strong><span data-i="journalsMetric">학술지</span></div>
+        <div class="stat"><strong id="num-countries">–</strong><span data-i="countriesMetric">저자 소속국</span></div>
+        <div class="stat updated"><span class="clock" aria-hidden="true"></span><div><span data-i="updated">검색 기준일</span><strong id="date-asof">–</strong></div></div>
+      </div>
+    </section>
+    <section class="home-insights" aria-labelledby="insight-heading">
+      <div class="wrap insight-band">
+        <div class="insight-lead">
+          <h2 id="insight-heading"><a href="insights/" data-i="insightTitle">최근 3년 연구 동향</a></h2>
+          <p id="home-insight-period"></p>
+        </div>
+        <div class="insight-highlight"><a href="insights/#keywords" data-i="leadTopic">최다 연구 주제</a><strong id="home-insight-topic">—</strong></div>
+        <div class="insight-highlight"><a href="insights/#countries" data-i="leadCountry">최다 논문 소속국</a><strong id="home-insight-country">—</strong></div>
+        <div class="insight-links"><a href="insights/" data-i="viewInsights">분석 그래프 보기</a><a href="insights/#relationships" data-i="viewConnections">논문 연결 검색</a><a href="insights/#researchers" data-i="viewResearchers">국가별 연구자 찾기</a></div>
+      </div>
+    </section>
+    <section id="data" class="data-section" aria-labelledby="data-title">
+      <div class="wrap data-grid">
+        <div class="data-intro">
+          <h2 id="data-title" data-i="dataTitle">데이터 다운로드와 인용</h2>
+          <p data-i="dataIntro">Excel에서 분석할 때는 CSV를, 저자별 소속국·식별자와 키워드 출처까지 활용할 때는 JSON을 선택하세요.</p>
+          <div class="data-files">
+            <a href="data/papers.csv" download="geminivirus-papers.csv" data-i="downloadCsv">전체 CSV 다운로드</a>
+            <a href="data/papers.json" download="geminivirus-papers.json" data-i="downloadJson">전체 JSON 다운로드</a>
+          </div>
+        </div>
+        <div class="data-refs">
+          <a href="https://github.com/viruskil/Eui-Joon-Kil/tree/main/geminivirus#readme" data-i="dataGuide">필드 설명과 Python 예제</a>
+          <a href="https://github.com/viruskil/Eui-Joon-Kil/commits/main/geminivirus/data/papers.json" data-i="dataHistory">데이터 변경 이력</a>
+          <a href="https://github.com/viruskil/Eui-Joon-Kil/issues/new?title=Geminivirus+Observatory+%7C+" data-i="correct">누락 논문·서지 오류 제보</a>
+          <details id="cite"><summary data-i="citeAction">데이터 인용하기</summary>
+            <p class="citation" id="citation-text"></p>
+            <div class="citation-links">
+              <button id="copy-citation" type="button" data-i="copyCitation" hidden>인용문 복사</button>
+              <a href="CITATION.cff" download>CITATION.cff</a>
+              <a id="exact-json" href="data/version.json" data-i="exactVersion">이 버전의 기록</a>
+            </div>
+            <p class="data-notice" data-i="citePaper">개별 연구 결과를 인용할 때는 각 논문의 원문 DOI를 사용하세요.</p>
+            <span id="copy-status" role="status" class="data-notice"></span>
+          </details>
+        </div>
+      </div>
+    </section>
+    <section class="wrap archive" id="archive" aria-labelledby="archive-title" tabindex="-1">
+      <div class="section-heading"><h2 id="archive-title" data-i="archive">논문 색인</h2><span class="schedule" id="schedule" hidden></span></div>
+      <p class="archive-range" id="archive-range">수록 기간 · 2020년 1월 1일부터</p>
+      <div class="filters" id="filter-group" role="search" aria-label="통합 검색">
+        <div class="field search-field"><label for="search" data-i="search">통합 검색</label><div class="input-wrap"><i class="lens" aria-hidden="true"></i><input id="search" type="search" autocomplete="off" placeholder="논문 제목, 저자, 주제어 검색"></div></div>
+        <div class="field"><label for="year" data-i="year">게재 연도</label><div class="select-wrap"><select id="year"><option value="">전체 연도</option></select></div></div>
+        <div class="field"><label for="journal" data-i="journal">학술지</label><div class="select-wrap"><select id="journal"><option>전체 학술지</option></select></div></div>
+        <div class="field"><label for="author" data-i="author">저자</label><div class="select-wrap"><select id="author"><option>전체 저자</option></select></div></div>
+        <div class="field"><label for="country" data-i="country">저자 소속국</label><div class="select-wrap"><select id="country"><option>전체 국가</option></select></div></div>
+      </div>
+      <div class="results-toolbar">
+        <div class="result-info"><span class="result-text" id="result-count" aria-live="polite" aria-atomic="true">논문 불러오는 중…</span><button class="reset" id="clear" type="button" data-i="reset" hidden>검색 초기화</button></div>
+        <div class="export-sort"><button id="filtered-csv" class="subset-download" type="button" disabled data-i="filteredCsv">검색 결과 CSV</button><div class="sortbox"><label for="sort" data-i="sort">정렬</label><div class="select-wrap"><select id="sort" aria-label="정렬"></select></div></div></div>
+      </div>
+      <div class="results" id="results" aria-busy="true"></div>
+      <nav id="pagination" class="pagination" aria-label="페이지" hidden></nav>
+    </section>
+    <section class="methods-wrap">
+      <div class="wrap">
+        <details id="method">
+          <summary><span data-i="navMethod">수록 기준</span><i aria-hidden="true"></i></summary>
+          <div class="method-body">
+            <div><h3 data-i="m1">어떤 논문을 수록하나요?</h3><p id="coverage" hidden></p><p class="sources"><a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener noreferrer">PubMed</a> · <a href="https://europepmc.org/" target="_blank" rel="noopener noreferrer">Europe PMC</a> · <a href="https://search.crossref.org/" target="_blank" rel="noopener noreferrer">Crossref</a> · <a href="https://openalex.org/" target="_blank" rel="noopener noreferrer">OpenAlex</a> · <a href="https://ictv.global/vmr" target="_blank" rel="noopener noreferrer">ICTV VMR</a></p></div>
+            <div><h3 data-i="m2">국가와 요약은 어떻게 표시하나요?</h3><p data-i="methodMeta"></p></div>
+          </div>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap foot-inner">
+      <div><strong lang="en">Geminivirus Observatory</strong><p data-i="footer">국립경국대학교 바이러스학연구실 제공</p></div>
+      <div class="foot-links"><a class="foot-link" href="https://github.com/viruskil/Eui-Joon-Kil/tree/main/geminivirus" lang="en">GitHub</a>
+      <a href="https://gknu-geminivirus-observatory.still-bead-2421.chatgpt.site/" data-i="liveArchive">연구실 운영 색인</a>
+      <a href="#" class="lab-link foot-link" target="_blank" rel="noopener noreferrer" hidden><span data-i="visit">연구실 홈페이지</span><i class="external" aria-hidden="true"></i></a></div>
+    </div>
+  </footer>
 </body>
 </html>
