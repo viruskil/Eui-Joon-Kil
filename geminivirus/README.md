@@ -32,6 +32,10 @@ The Virology Laboratory at Gyeongkuk National University maintains this bilingua
 
 CSV의 복수 값은 ` | `로 구분합니다. 빈 값은 해당 정보가 미확인임을 뜻합니다. 국가별 편수는 한 논문이 여러 국가에 포함될 수 있습니다. In the JSON, an absent field or an empty list indicates unavailable information. International papers count once in each participating country. Insights uses the most recent 36 calendar months through `asOf`.
 
+저자명은 출처의 표기를 유지합니다. 같은 연구자가 이니셜과 전체 이름으로 따로 나타날 수 있고, 일부 과거 서지 레코드에는 저자명 자리에 소속기관 문구가 들어 있습니다. 연구자별 실적을 분석할 때는 `authorships`의 저자별 증거·ORCID와 원문 저자란을 함께 확인하세요.
+
+Byline strings can contain name variants or affiliation text inherited from historical records. For person-level analyses, check the author-specific identifiers and affiliation evidence in `authorships` against the publisher's byline.
+
 ### Python 이용 예 · Example
 
 The following example uses Python's standard library to count publications by year and list the titles and original links for papers with an author affiliation in South Korea.
