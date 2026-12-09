@@ -2,9 +2,9 @@
 
 국립경국대학교 바이러스학연구실이 제공하는 제미니바이러스과 학술지 논문 색인입니다. 2020년 1월 1일부터 정식 게재된 논문을 수록하며, 국문·영문 요약과 원문 링크를 제공합니다.
 
-The Virology Laboratory at Gyeongkuk National University maintains this bilingual index of journal publications on *Geminiviridae* from 1 January 2020. Browse the archive, search connections between papers, or download the same data used for the figures.
+The Virology Laboratory at Gyeongkuk National University maintains this bilingual index of journal publications on *Geminiviridae* from 1 January 2020. Browse the archive, explore research leaders and their indexed publications, or download the same data used for the figures.
 
-[논문 검색 · Browse](https://viruskil.github.io/Eui-Joon-Kil/geminivirus/#archive) · [연구 동향 · Insights](https://viruskil.github.io/Eui-Joon-Kil/geminivirus/insights/) · [연구실 · Laboratory](https://gknu-virology-lab.still-bead-2421.chatgpt.site/)
+[논문 검색 · Browse](https://viruskil.github.io/Eui-Joon-Kil/geminivirus/#archive) · [연구 동향 · Insights](https://viruskil.github.io/Eui-Joon-Kil/geminivirus/insights/) · [주요 연구자 · Featured researchers](https://viruskil.github.io/Eui-Joon-Kil/geminivirus/researchers/) · [연구실 · Laboratory](https://gknu-virology-lab.still-bead-2421.chatgpt.site/)
 
 ## 데이터 이용 · Download and reuse
 

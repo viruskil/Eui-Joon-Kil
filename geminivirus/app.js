@@ -9,7 +9,7 @@ const ui = {
     copyCitation: '인용문 복사', copied: '인용문을 복사했습니다.', selectCitation: '인용문을 선택했습니다. 복사해서 사용하세요.',
     exactVersion: '이 버전의 기록', citePaper: '개별 연구 결과를 인용할 때는 각 논문의 원문 DOI를 사용하세요.',
     filteredCsv: '검색 결과 CSV', liveArchive: '연구실 운영 색인',
-    navInsights: '연구 동향', navResearchers: '연구자', insightTitle: '최근 3년 연구 동향', leadTopic: '최다 연구 주제', leadCountry: '최다 논문 소속국', viewInsights: '분석 그래프 보기', viewResearchers: '국가별 연구자 찾기', viewConnections: '논문 연결 검색', paperConnections: '연결 논문 보기',
+    navInsights: '연구 동향', navResearchers: '주요 연구자', insightTitle: '최근 3년 연구 동향', leadTopic: '최다 연구 주제', leadCountry: '최다 논문 소속국', viewInsights: '분석 그래프 보기', viewResearchers: '주요 연구자 소개',
     skip: '논문 목록으로 이동', lab: '바이러스학연구실', univ: '국립경국대학교', navArchive: '논문 색인',
     navMethod: '수록 기준', navLab: '연구실', deck: '2020년 1월 1일부터 게재된 제미니바이러스과 논문과 주요 연구 결과를 한국어와 영어로 살펴보세요.', year: '게재 연도', allYears: '전체 연도', archiveRange: '수록 기간',
     caption: '제미니바이러스의 쌍구형 캡시드 모식도', papersMetric: '수록 논문', journalsMetric: '학술지', countriesMetric: '저자 소속국',
@@ -36,7 +36,7 @@ const ui = {
     copyCitation: 'Copy citation', copied: 'Citation copied.', selectCitation: 'Citation selected. Copy it to your clipboard.',
     exactVersion: 'Exact version record', citePaper: 'When citing a research finding, use the DOI of the original paper.',
     filteredCsv: 'Export results as CSV', liveArchive: 'Lab-maintained index',
-    navInsights: 'Insights', navResearchers: 'Researchers', insightTitle: 'Three years of research', leadTopic: 'Most frequent topic', leadCountry: 'Leading affiliation country', viewInsights: 'Explore the charts', viewResearchers: 'Find researchers by country', viewConnections: 'Search paper connections', paperConnections: 'Explore related papers',
+    navInsights: 'Insights', navResearchers: 'Researchers', insightTitle: 'Three years of research', leadTopic: 'Most frequent topic', leadCountry: 'Leading affiliation country', viewInsights: 'Explore the charts', viewResearchers: 'Meet the researchers',
     skip: 'Skip to publications', lab: 'Virology Laboratory', univ: 'Gyeongkuk National University', navArchive: 'Publications',
     navMethod: 'Coverage', navLab: 'Laboratory', deck: 'Explore research on the Geminiviridae family published since January 1, 2020, with summaries in English and Korean.', year: 'Publication year', allYears: 'All years', archiveRange: 'Archive coverage',
     caption: 'Schematic of a geminate capsid', papersMetric: 'Publications', journalsMetric: 'Journals', countriesMetric: 'Affiliation countries',
@@ -317,13 +317,6 @@ function article(p) {
   globe.setAttribute('aria-hidden', 'true');
   country.append(globe, make('span', 'sr-only', t.country + ' · '), make('span', '', p.countries.length ? p.countries.map(c => localCountry(c)).sort(collator.compare).join(' · ') : t.countryUnknown));
   notes.append(country);
-  const identifier = p.doi || (p.url && 'url:' + p.url);
-  if (identifier) {
-    const related = make('a', 'paper-connections', t.paperConnections);
-    related.href = 'insights/?' + new URLSearchParams({paper:identifier}) + '#relationships';
-    related.setAttribute('aria-label', t.paperConnections + ' · ' + p.title);
-    notes.append(related);
-  }
   if (['title', 'title-only', 'title_only'].includes(p.summaryBasis)) notes.append(make('span', 'basis', t.basisTitle));
   content.append(journal, title, authorLine(p), summary, notes);
   item.append(date, content);

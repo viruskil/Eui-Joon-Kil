@@ -1,0 +1,254 @@
+[
+  {
+    "slug": "eui-joon-kil",
+    "name": "Eui-Joon Kil",
+    "nameKo": "길의준",
+    "country": "KR",
+    "affiliation": "Gyeongkuk National University",
+    "affiliationKo": "국립경국대학교",
+    "ko": "국내 작물의 바이러스 발생을 조사하고, 토마토와 고추의 제미니바이러스병을 진단하고 관리하는 방법을 연구합니다.",
+    "en": "Studies plant viruses in Korean crops, with an emphasis on detecting and managing geminivirus diseases of tomato and pepper.",
+    "url": "https://pmed.gknu.ac.kr/department/laboratory/virus",
+    "orcid": "0000-0002-7256-3879",
+    "openAlex": "A5004288240",
+    "photo": "portraits/eui-joon-kil.jpg",
+    "photoUrl": "https://viruskil.github.io/Eui-Joon-Kil/",
+    "photoCredit": "GKNU Virology Laboratory"
+  },
+  {
+    "slug": "sota-koeda",
+    "name": "Sota Koeda",
+    "country": "JP",
+    "affiliation": "Kindai University",
+    "affiliationKo": "긴키대학교",
+    "ko": "토마토와 고추 품종의 베고모바이러스 저항성을 비교하고, 채소 육종에 활용할 수 있는 저항성 형질을 연구합니다.",
+    "en": "Studies resistance to begomoviruses in tomato and pepper varieties and how to use those traits in vegetable breeding.",
+    "url": "https://www.kindai.ac.jp/english/research/researchers/introduce/koeda-sota-7a1.html",
+    "orcid": "0000-0001-5921-8432",
+    "openAlex": "A5025208409",
+    "profileHasPhoto": true
+  },
+  {
+    "slug": "elly-kesumawati",
+    "name": "Elly Kesumawati",
+    "country": "ID",
+    "affiliation": "Universitas Syiah Kuala",
+    "affiliationKo": "시아쿠알라대학교",
+    "ko": "인도네시아 아체 지역의 고추에서 베고모바이러스의 다양성과 지역 품종의 병 저항성을 연구합니다.",
+    "en": "Studies begomovirus diversity in peppers in Aceh, Indonesia, and disease resistance in local pepper varieties.",
+    "url": "https://fsd.usk.ac.id/ellykesumawati/",
+    "openAlex": "A5091325187",
+    "profileHasPhoto": true
+  },
+  {
+    "slug": "xueping-zhou",
+    "name": "Xueping Zhou",
+    "country": "CN",
+    "affiliation": "Institute of Plant Protection, Chinese Academy of Agricultural Sciences",
+    "affiliationKo": "중국농업과학원 식물보호연구소",
+    "ko": "중국에서 작물에 발생하는 베고모바이러스의 다양성과 식물의 방어 반응을 연구합니다.",
+    "en": "Studies the diversity of crop-infecting begomoviruses in China and how plants respond to infection.",
+    "url": "https://ipp.caas.cn/en/AboutIPPCAAS/Ourpeople/Professors/8b1972d19f1e46b088dfd6ee4f9cafd0.htm",
+    "orcid": "0000-0001-5311-7331",
+    "openAlex": "A5089986454",
+    "profileHasPhoto": true
+  },
+  {
+    "slug": "supriya-chakraborty",
+    "name": "Supriya Chakraborty",
+    "country": "IN",
+    "affiliation": "Jawaharlal Nehru University",
+    "affiliationKo": "자와할랄 네루 대학교",
+    "ko": "제미니바이러스와 식물 사이의 상호작용을 연구하고 작물의 바이러스병 저항성을 조사합니다.",
+    "en": "Studies interactions between geminiviruses and their plant hosts, including disease resistance in crops.",
+    "url": "https://www.jnu.ac.in/content/schakraborty",
+    "orcid": "0000-0001-9301-2649",
+    "openAlex": "A5045275407",
+    "profileHasPhoto": true
+  },
+  {
+    "slug": "muhammad-shah-nawaz-ul-rehman",
+    "name": "Muhammad Shah Nawaz-ul-Rehman",
+    "aliases": [
+      "Muhammad Shah Nawaz Ul Rehman",
+      "Shah Nawaz ur Rehman"
+    ],
+    "country": "PK",
+    "affiliation": "University of Agriculture Faisalabad",
+    "affiliationKo": "파이살라바드 농업대학교",
+    "ko": "파키스탄 작물에서 발견되는 제미니바이러스와 위성 DNA의 다양성 및 진화를 연구합니다.",
+    "en": "Studies the diversity and evolution of geminiviruses and their associated satellites in crops in Pakistan.",
+    "url": "https://web.uaf.edu.pk/FacultyProfile/Profile/291",
+    "orcid": "0000-0001-5654-7687",
+    "openAlex": "A5090038006",
+    "profileHasPhoto": true
+  },
+  {
+    "slug": "francisco-murilo-zerbini",
+    "name": "Francisco Murilo Zerbini",
+    "aliases": [
+      "F. Murilo Zerbini",
+      "Francisco Murilo Zerbini Junior"
+    ],
+    "country": "BR",
+    "affiliation": "Universidade Federal de Viçosa",
+    "affiliationKo": "비소자 연방대학교",
+    "ko": "브라질의 작물과 야생식물에 분포하는 베고모바이러스의 생태와 진화, 분류를 연구합니다.",
+    "en": "Studies the ecology, evolution and taxonomy of begomoviruses found in cultivated and wild plants in Brazil.",
+    "url": "https://www.dfp.ufv.br/departamento/docentes/zerbini/",
+    "orcid": "0000-0001-8617-0200",
+    "openAlex": "A5047903688",
+    "profileHasPhoto": true
+  },
+  {
+    "slug": "jesus-navas-castillo",
+    "name": "Jesús Navas-Castillo",
+    "country": "ES",
+    "affiliation": "Instituto de Hortofruticultura Subtropical y Mediterránea La Mayora (IHSM-UMA-CSIC)",
+    "affiliationKo": "말라가대학교·스페인 국립연구위원회 라마요라 원예연구소",
+    "ko": "가루이가 매개하는 작물 바이러스의 진단과 역학, 유전적 다양성을 연구합니다.",
+    "en": "Studies the diagnosis, epidemiology and genetic diversity of whitefly-borne viruses in horticultural crops.",
+    "url": "https://www.ihsm.uma-csic.es/investigadores/2",
+    "orcid": "0000-0002-8616-6241",
+    "openAlex": "A5060049312",
+    "profileHasPhoto": true
+  },
+  {
+    "slug": "rosa-lozano-duran",
+    "name": "Rosa Lozano-Durán",
+    "country": "DE",
+    "affiliation": "Max Planck Institute for Plant Breeding Research",
+    "affiliationKo": "막스플랑크 식물육종연구소",
+    "ko": "식물이 제미니바이러스 감염을 어떻게 감지하고 세포 수준에서 방어하는지 연구합니다.",
+    "en": "Studies how plants recognize geminivirus infection and how antiviral defenses work in plant cells.",
+    "url": "https://www.mpipz.mpg.de/pant-virol-dpt",
+    "orcid": "0000-0001-7348-8842",
+    "openAlex": "A5031066862",
+    "profileHasPhoto": true
+  },
+  {
+    "slug": "jean-michel-lett",
+    "name": "Jean-Michel Lett",
+    "country": "FR",
+    "affiliation": "CIRAD, Réunion",
+    "affiliationKo": "프랑스 국제농업연구개발센터(CIRAD), 레위니옹",
+    "ko": "인도양과 아프리카 농업 생태계에서 제미니바이러스를 조사하고 지역별 바이러스 다양성을 비교합니다.",
+    "en": "Surveys geminiviruses in Indian Ocean and African agricultural systems and compares their diversity across regions.",
+    "url": "https://publications.cirad.fr/auteur.php?mat=1926",
+    "orcid": "0000-0003-1585-5338",
+    "openAlex": "A5054453253"
+  },
+  {
+    "slug": "darren-martin",
+    "name": "Darren P. Martin",
+    "aliases": [
+      "Darren Martin",
+      "Darren Patrick Martin"
+    ],
+    "country": "ZA",
+    "affiliation": "University of Cape Town",
+    "affiliationKo": "케이프타운대학교",
+    "ko": "바이러스 유전체의 진화와 재조합을 분석하고 아프리카 옥수수줄무늬바이러스의 계통 역사를 연구합니다.",
+    "en": "Studies viral evolution and recombination, including the evolutionary history of maize streak virus in Africa.",
+    "url": "https://idm.uct.ac.za/contacts/darren-martin",
+    "orcid": "0000-0002-8785-0870",
+    "openAlex": "A5041953916",
+    "profileHasPhoto": true
+  },
+  {
+    "slug": "justin-pita",
+    "name": "Justin Pita",
+    "aliases": [
+      "Justin Simon Pita",
+      "Justin S. Pita"
+    ],
+    "country": "CI",
+    "affiliation": "Central and West African Virus Epidemiology (WAVE)",
+    "affiliationKo": "중앙·서아프리카 바이러스 역학센터(WAVE)",
+    "ko": "서아프리카와 중앙아프리카에서 카사바 모자이크병의 분포를 조사하고 지역 간 식물병 감시를 이끕니다.",
+    "en": "Studies the distribution of cassava mosaic disease and leads regional plant disease surveillance in West and Central Africa.",
+    "url": "https://wave-center.org/team/pr-justin-pita/",
+    "orcid": "0000-0003-2815-5904",
+    "openAlex": "A5021660513"
+  },
+  {
+    "slug": "alice-inoue-nagata",
+    "name": "Alice Kazuko Inoue-Nagata",
+    "aliases": [
+      "Alice K. Inoue-Nagata",
+      "Alice Inoue-Nagata"
+    ],
+    "country": "BR",
+    "affiliation": "Embrapa Hortaliças",
+    "affiliationKo": "브라질 농업연구공사(Embrapa) 채소연구소",
+    "ko": "브라질 채소 작물에서 토마토를 비롯한 다양한 기주에 나타나는 베고모바이러스의 다양성과 역학을 연구합니다.",
+    "en": "Studies the diversity and epidemiology of begomoviruses in Brazilian vegetable crops, including tomato.",
+    "url": "https://www.embrapa.br/equipe/-/empregado/299102/alice-kazuko-inoue-nagata",
+    "orcid": "0000-0002-8355-9269",
+    "openAlex": "A5009103795"
+  },
+  {
+    "slug": "james-legg",
+    "name": "James Legg",
+    "aliases": [
+      "James P. Legg",
+      "James Peter Legg"
+    ],
+    "country": "TZ",
+    "affiliation": "International Institute of Tropical Agriculture (IITA), Tanzania",
+    "affiliationKo": "국제열대농업연구소(IITA), 탄자니아",
+    "ko": "카사바 모자이크병의 역학을 연구하고 현장 조사와 지역 협력을 통해 아프리카의 카사바 병해 관리를 지원합니다.",
+    "en": "Studies the epidemiology of cassava mosaic disease and works with regional partners on field surveillance and cassava disease management in Africa.",
+    "url": "https://iita.org/staff/legg-james/",
+    "orcid": "0000-0003-4140-3757",
+    "photo": "portraits/james-legg.jpg",
+    "photoUrl": "https://iita.org/staff/legg-james/",
+    "photoCredit": "IITA",
+    "license": "CC BY-NC 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  {
+    "slug": "linda-hanley-bowdoin",
+    "name": "Linda Hanley-Bowdoin",
+    "aliases": [
+      "Linda K. Hanley-Bowdoin"
+    ],
+    "country": "US",
+    "affiliation": "North Carolina State University",
+    "affiliationKo": "노스캐롤라이나 주립대학교",
+    "ko": "식물과 제미니바이러스의 상호작용을 연구하며 카사바 모자이크병과 작물 저항성에 주목합니다.",
+    "en": "Studies plant–geminivirus interactions, with a focus on cassava mosaic disease and crop resistance.",
+    "url": "https://cassavavirusevolution.vcl.ncsu.edu/content/linda-hanley-bowdoin",
+    "orcid": "0000-0001-7999-8595"
+  },
+  {
+    "slug": "judith-brown",
+    "name": "Judith K. Brown",
+    "aliases": [
+      "Judith Brown"
+    ],
+    "country": "US",
+    "affiliation": "University of Arizona",
+    "affiliationKo": "애리조나대학교",
+    "ko": "베고모바이러스와 매개 가루이를 연구하며 작물 바이러스의 진단, 역학과 분류를 발전시켜 왔습니다.",
+    "en": "Studies begomoviruses and their whitefly vectors, with contributions to virus diagnosis, epidemiology and classification.",
+    "url": "https://profiles.arizona.edu/person/jkbrown",
+    "orcid": "0000-0003-4669-8443"
+  },
+  {
+    "slug": "marc-fuchs",
+    "name": "Marc F. Fuchs",
+    "aliases": [
+      "Marc Fuchs"
+    ],
+    "country": "US",
+    "affiliation": "Cornell University",
+    "affiliationKo": "코넬대학교",
+    "ko": "포도 붉은반점병을 비롯한 과수 바이러스병의 역학, 진단과 재배 현장의 관리 방법을 연구합니다.",
+    "en": "Studies the epidemiology, diagnosis and vineyard management of viral diseases, including grapevine red blotch disease.",
+    "url": "https://cals.cornell.edu/people/marc-f-fuchs",
+    "orcid": "0000-0001-5332-6766",
+    "openAlex": "A5054941032",
+    "profileHasPhoto": true
+  }
+]

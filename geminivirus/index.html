@@ -9,8 +9,8 @@
   <link rel="canonical" href="https://viruskil.github.io/Eui-Joon-Kil/geminivirus/">
   <script>
     const bookmark = new URL(location.href);
-    if (["#relationships", "#keywords", "#countries", "#researchers"].includes(bookmark.hash) ||
-        bookmark.searchParams.has("paper") || bookmark.searchParams.has("researcher")) {
+    if (["#keywords", "#countries", "#researchers"].includes(bookmark.hash) ||
+        bookmark.searchParams.has("researcher")) {
       location.replace(new URL("insights/" + bookmark.search + bookmark.hash, document.baseURI));
     }
   </script>
@@ -29,7 +29,7 @@
       <nav aria-label="메인 메뉴" id="main-nav">
         <a href="#archive" data-i="navArchive">논문 색인</a>
         <a href="insights/" data-i="navInsights">연구 동향</a>
-        <a href="insights/#researchers" data-i="navResearchers">연구자</a>
+        <a href="researchers/" data-i="navResearchers">주요 연구자</a>
         <a href="#data" data-i="navData">데이터·인용</a>
         <a href="#" class="lab-link" target="_blank" rel="noopener noreferrer" hidden><span data-i="navLab">연구실</span><i class="external" aria-hidden="true"></i></a>
       </nav>
@@ -69,7 +69,7 @@
         </div>
         <div class="insight-highlight"><a href="insights/#keywords" data-i="leadTopic">최다 연구 주제</a><strong id="home-insight-topic">—</strong></div>
         <div class="insight-highlight"><a href="insights/#countries" data-i="leadCountry">최다 논문 소속국</a><strong id="home-insight-country">—</strong></div>
-        <div class="insight-links"><a href="insights/" data-i="viewInsights">분석 그래프 보기</a><a href="insights/#relationships" data-i="viewConnections">논문 연결 검색</a><a href="insights/#researchers" data-i="viewResearchers">국가별 연구자 찾기</a></div>
+        <div class="insight-links"><a href="insights/" data-i="viewInsights">분석 그래프 보기</a><a href="researchers/" data-i="viewResearchers">주요 연구자</a></div>
       </div>
     </section>
     <section id="data" class="data-section" aria-labelledby="data-title">

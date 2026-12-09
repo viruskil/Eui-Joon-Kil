@@ -36,7 +36,6 @@
 @media(max-width:680px){.archive .filters{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 .foot-links{display:flex;align-items:center;gap:1.25rem;flex-wrap:wrap}
-.paper-connections{color:#315c45;font-size:.88rem;text-decoration:underline;text-underline-offset:.2em}
 
 .data-section {
   padding: 2.6rem 0;

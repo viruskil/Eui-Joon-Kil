@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#112f29">
-  <meta name="description" content="제미니바이러스 연구의 최근 3년 주제, 국가별 연구, 논문 연결 관계와 연구자별 논문을 살펴보세요.">
+  <meta name="description" content="제미니바이러스 연구의 최근 3년 주제, 국가별 연구와 연구자별 논문을 살펴보세요.">
   <title>연구 동향 · Geminivirus Observatory</title>
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../style.css">
@@ -27,7 +27,7 @@
         <dl class="report-totals"><div><dt data-t="recentPapers">분석 논문</dt><dd id="total-papers">–</dd></div><div><dt data-t="countries">소속 국가·지역</dt><dd id="total-countries">–</dd></div><div><dt data-t="activeResearchers">소속국 확인 연구자</dt><dd id="total-researchers">–</dd></div></dl>
       </div>
     </section>
-    <nav class="report-nav" id="section-nav" aria-label="분석 항목"><div class="wrap"><a href="#keywords" data-t="topics">주제 키워드</a><a href="#countries" data-t="countriesHeading">국가별 연구</a><a href="#relationships" data-t="relations">논문 연결 관계</a><a href="#researchers" data-t="directory">국가별 연구자</a></div></nav>
+    <nav class="report-nav" id="section-nav" aria-label="분석 항목"><div class="wrap"><a href="#keywords" data-t="topics">주제 키워드</a><a href="#countries" data-t="countriesHeading">국가별 연구</a><a href="#researchers" data-t="directory">국가별 연구자</a><a href="../researchers/" data-t="leaders">주요 연구자 소개</a></div></nav>
     <div class="wrap report-body">
       <p id="load-state" class="load-state" role="status" data-t="loading">분석 자료를 불러오는 중입니다.</p>
       <div id="content" hidden>
@@ -43,24 +43,6 @@
             <button type="button" class="more-bars" id="more-countries"></button>
           </section>
         </div>
-        <section id="relationships" class="wide-section" aria-labelledby="heading-relations">
-          <div class="section-head"><h2 id="heading-relations" data-t="relations">논문 연결 관계</h2><p data-t="relationInfo">논문을 검색해 선택하면 공통 저자나 연구 주제가 있는 논문과 연결 근거를 볼 수 있습니다.</p></div>
-          <div class="connection-search" role="search" aria-labelledby="heading-relations">
-            <label><span class="field-title" data-t="findPaper">기준 논문 찾기</span><input id="relation-query" class="control" type="search" autocomplete="off" placeholder="논문 제목, 저자, DOI, 키워드" aria-controls="paper-hits"></label>
-            <label><span class="field-title" data-t="relationScope">탐색 기간</span><select id="relation-scope" class="control"><option value="recent" data-t="threeYears">최근 3년</option><option value="all" data-t="allIndexed">전체 수록 기간 (2020년부터)</option></select></label>
-          </div>
-          <p class="connection-count" id="hit-count" role="status"></p>
-          <ul id="paper-hits" class="paper-hits"></ul>
-          <div id="hit-pager" class="directory-pager"></div>
-          <section id="relation-output" class="connection-output" aria-labelledby="focal-title" tabindex="-1" hidden>
-            <div class="focal-citation"><p class="field-title" data-t="focus">기준 논문</p><h3 id="focal-title"></h3><p id="focal-meta" class="paper-meta"></p><div id="focal-link"></div></div>
-            <button type="button" id="network-toggle" class="network-toggle" aria-expanded="false" aria-controls="network-panel" data-t="viewGraph">연결 그래프 보기</button>
-            <div id="network-panel" hidden>
-              <div class="relationship-layout"><div class="graph-area"><div id="graph"></div><div class="graph-legend"><span><i class="line solid"></i><span data-t="sharedAuthor">공통 저자</span></span><span><i class="line dashed"></i><span data-t="sharedTopic">공통 주제</span></span></div></div><div class="relationship-detail" id="relation-detail" aria-live="polite"></div></div>
-            </div>
-            <h4 id="connection-heading"></h4><div id="relation-list"></div>
-          </section>
-        </section>
         <section id="researchers" class="wide-section" aria-labelledby="heading-researchers">
           <div class="section-head"><h2 id="heading-researchers" data-t="directory">국가별 연구자</h2><p data-t="directoryInfo">선택한 국가의 소속기관으로 발표한 최근 3년 수록 논문 수를 기준으로 정렬합니다. 이름을 선택하면 전체 수록 기간의 논문을 볼 수 있습니다.</p></div>
           <div class="directory-controls"><label><span class="field-title" data-t="selectCountry">소속 국가·지역</span><select id="research-country" class="control"></select></label><label><span class="field-title" data-t="findAuthor">연구자 검색</span><input id="research-name" class="control" type="search" autocomplete="off"></label><label><span class="field-title" data-t="rankingPeriod">순위 산정 기간</span><select id="rank-period" class="control"><option value="recent" data-t="threeYears">최근 3년</option><option value="all" data-t="allIndexed">전체 수록 기간 (2020년부터)</option></select></label></div>

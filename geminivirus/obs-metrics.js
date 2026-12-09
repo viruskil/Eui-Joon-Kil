@@ -195,14 +195,13 @@ function makeAuthorshipRows(papers) {
 }
 function compileAuthors(papers,recentKeys){
   const {rows,sources}=makeAuthorshipRows(papers);
-  const authors=new Map(),byWork=new Map(),withCountry=new Set(),countriesByWork=new Map();
+  const authors=new Map(),withCountry=new Set(),countriesByWork=new Map();
   for(const row of rows){
     const {key,name,work,paper,countries}=row;
     if(!authors.has(key))authors.set(key,{key,name,papers:new Map(),countryPapers:new Map()});
     const a=authors.get(key);
     if(name.length>a.name.length||(name.length===a.name.length&&compare(name,a.name)<0))a.name=name;
     a.papers.set(work,paper);
-    add(byWork,work,key);
     for(const c of countries){
       add(a.countryPapers,c,work);add(countriesByWork,work,c);withCountry.add(work);
     }
@@ -217,7 +216,7 @@ function compileAuthors(papers,recentKeys){
     }
     result.push({key:a.key,name:a.name,countries:Object.keys(countryPapers).sort(compare),papers,recentPapers,countryPapers,countryRecentPapers});
   }
-  return {profiles:result,byWork,countriesByWork,withCountry,sources};
+  return {profiles:result,countriesByWork,withCountry,sources};
 }
 export function rankResearchers(metrics,countryName='',period='recent'){
   const c=country(countryName), isAll=period==='all';
@@ -239,19 +238,11 @@ export function buildMetrics(papers,asOf){
   }
   recent.sort(latest);
   const allAuthors=compileAuthors([...byKey.values()].sort(latest),recentKeys);
-  const topicRows=new Map(),countryRows=new Map(),features=new Map();
-  const recentIndex=new Map(),archiveIndex=new Map();
+  const topicRows=new Map(),countryRows=new Map();
   const literal=authorKeywordRows(recent);
   const coverage={dated:recent.length,countries:0,authorships:0,keywords:0,recentWithAuthorKeywords:literal.covered};
-  for(const [key,p] of byKey){
-    const tags=concepts(p), authors=[...(allAuthors.byWork.get(key)||[])];
-    features.set(key,{tags,authors});
-    const inWindow=recentKeys.has(key);
-    for(const token of [...tags.map(id=>'t:'+id),...authors.map(id=>'a:'+id)]){
-      add(archiveIndex,token,key);
-      if(inWindow)add(recentIndex,token,key);
-    }
-    if(!inWindow)continue;
+  for(const p of recent){
+    const key=paperKey(p), tags=concepts(p);
     if(tags.length)coverage.keywords++;
     for(const id of tags){
       if(!topicRows.has(id)){const {ko,en,group}=glossary.get(id);topicRows.set(id,{id,ko,en,group,count:0,papers:[]});}
@@ -268,75 +259,5 @@ export function buildMetrics(papers,asOf){
   const researchers=allAuthors.profiles;
   return {...window,recent,partialExcluded,undated,byKey,authorKeywords:literal.list,
     keywords:[...topicRows.values()].sort(descending),countries:[...countryRows.values()].sort(descending),
-    researchers,coverage,datasetAffiliations:allAuthors.sources,
-    _features:features,_recentKeys:recentKeys,_recentIndex:recentIndex,_archiveIndex:archiveIndex,
-    _researcherByKey:new Map(researchers.map(r=>[r.key,r]))};
-}
-
-function searchText(value) {
-  return nameNorm(value).normalize('NFC');
-}
-
-// Build once per archive revision so queries can match author, title, journal,
-// DOI, author keywords and the same bilingual concepts used in the charts.
-export function buildPaperSearchIndex(metrics) {
-  return [...metrics.byKey.values()].sort(latest).map(paper=>{
-    const key=paperKey(paper), title=searchText(paper.title);
-    const topics=metrics._features.get(key).tags.flatMap(id=>{
-      const entry=glossary.get(id);
-      return [entry.ko,entry.en];
-    });
-    const authors=searchText((paper.authors||[]).join(' '));
-    const doi=labelNorm(paper.doi).replace(/^https?:\/\/(?:dx\.)?doi\.org\//,'');
-    const fields=[paper.journal,paper.date,doi,...(paper.authorKeywords||[]),...topics];
-    return {key,paper,title,authors,doi,recent:metrics._recentKeys.has(key),
-      text:[title,authors,searchText(fields.filter(Boolean).join(' '))].join(' ')};
-  });
-}
-
-export function searchPapers(index,input='',scope='recent') {
-  const raw=labelNorm(input).replace(/^(?:https?:\/\/(?:dx\.)?doi\.org\/|doi:\s*)/,'').trim();
-  const phrase=searchText(raw),tokens=phrase.split(' ').filter(Boolean);
-  const matches=[];
-  for(const row of index){
-    if(scope!=='all'&&!row.recent)continue;
-    if(!tokens.every(token=>row.text.includes(token)))continue;
-    let score=0;
-    if(raw&&raw===row.doi)score=4;
-    else if(phrase&&row.title===phrase)score=3;
-    else if(phrase&&row.title.includes(phrase))score=2;
-    else if(phrase&&row.authors.includes(phrase))score=1;
-    matches.push({row,score});
-  }
-  // Stable sorting keeps date/identifier order for ties and empty queries.
-  return matches.sort((a,b)=>b.score-a.score).map(match=>match.row);
-}
-
-export function relatedPapers(metrics,focusKey,limit=6,scope='recent') {
-  const center=metrics._features.get(focusKey), all=scope==='all';
-  if(!center||(!all&&!metrics._recentKeys.has(focusKey))||!Number.isFinite(limit)||limit<1)return [];
-  const index=all?metrics._archiveIndex:metrics._recentIndex;
-  const potential=new Set(), n=all?metrics.byKey.size:metrics.recent.length;
-  for(const token of [...center.tags.map(id=>'t:'+id),...center.authors.map(id=>'a:'+id)]){
-    for(const other of index.get(token)||[])if(other!==focusKey)potential.add(other);
-  }
-  const edges=[];
-  for(const key of potential){
-    const other=metrics._features.get(key);
-    const tags=center.tags.filter(t=>other.tags.includes(t)).map(id=>glossary.get(id));
-    const named=tags.some(t=>t.group==='virus'), significant=tags.filter(t=>t.group==='research'||t.group==='vector');
-    const sharedAuthorIds=center.authors.filter(id=>other.authors.includes(id));
-    const classes=new Set(tags.map(t=>t.group));
-    // Two crop or genus labels alone do not qualify. A second, distinct
-    // research concept or crop plus observed research concept can qualify.
-    if(!sharedAuthorIds.length&&!named&&!(significant.length>=2||(significant.length&&classes.size>=2)))continue;
-    const tagScores=tags.map(t=>{
-      const freq=index.get('t:'+t.id).size;
-      const weight=({virus:2,research:1.35,vector:1.15,crop:.55,genus:.35})[t.group];
-      return {t,score:weight*(1+Math.log((1+n)/(1+freq)))};
-    }).sort((a,b)=>b.score-a.score||compare(a.t.id,b.t.id));
-    const score=tagScores.reduce((sum,x)=>sum+x.score,0)/Math.sqrt(Math.max(1,center.tags.length)*Math.max(1,other.tags.length))+Math.min(sharedAuthorIds.length,3)*3;
-    edges.push({key,paper:metrics.byKey.get(key),score,sharedKeywords:tagScores.map(({t})=>({id:t.id,ko:t.ko,en:t.en})),sharedAuthors:sharedAuthorIds.map(id=>metrics._researcherByKey.get(id).name).sort(compare)});
-  }
-  return edges.sort((a,b)=>b.score-a.score||latest(a.paper,b.paper)).slice(0,Math.floor(limit));
+    researchers,coverage,datasetAffiliations:allAuthors.sources};
 }
