@@ -2266,20 +2266,6 @@
     "licenseUrl": "https://www.frontiersin.org/RegisteredUserConditions.aspx"
   },
   {
-    "slug": "jang-kyun-seo",
-    "name": "Jang-Kyun Seo",
-    "country": "KR",
-    "affiliation": "Seoul National University",
-    "affiliationKo": "서울대학교",
-    "ko": "고추 바이롬을 분석하고 토마토 품종의 황화잎말림바이러스 감염 반응을 연구합니다.",
-    "en": "Studies pepper viromes and the response of tomato plants to tomato yellow leaf curl virus.",
-    "url": "https://gsiat.snu.ac.kr/eng/people/people01.asp?bgbn=R&cate=BC03&seq=32",
-    "nameKo": "서장균",
-    "orcid": "0000-0003-4363-1462",
-    "openAlex": "A5019778285",
-    "profileHasPhoto": true
-  },
-  {
     "slug": "kyeong-yeoll-lee",
     "name": "Kyeong-Yeoll Lee",
     "country": "KR",
@@ -2290,39 +2276,6 @@
     "url": "https://research.knu.ac.kr/en/persons/kyeong-yeoll-lee/",
     "nameKo": "이경열",
     "orcid": "0000-0002-0534-1942"
-  },
-  {
-    "slug": "aamir-lal",
-    "name": "Aamir Lal",
-    "country": "KR",
-    "affiliation": "Gyeongkuk National University",
-    "affiliationKo": "국립경국대학교",
-    "ko": "한국과 파키스탄의 목본 식물에서 발견되는 제미니바이러스의 다양성과 박과 채소의 바이러스병을 연구합니다.",
-    "en": "Studies geminivirus diversity in woody plants in Korea and Pakistan, as well as viral diseases of cucurbit crops.",
-    "url": "https://gknu-virology-lab.still-bead-2421.chatgpt.site/#people",
-    "orcid": "0000-0003-3810-8554",
-    "openAlex": "A5034836472",
-    "photo": "portraits/aamir-lal.jpg",
-    "photoUrl": "https://gknu-virology-lab.still-bead-2421.chatgpt.site/#people",
-    "photoCredit": "GKNU Virology Laboratory",
-    "profileHasPhoto": true
-  },
-  {
-    "slug": "muhammad-amir-qureshi",
-    "name": "Muhammad Amir Qureshi",
-    "country": "KR",
-    "affiliation": "Gyeongkuk National University",
-    "affiliationKo": "국립경국대학교",
-    "ko": "제미니바이러스와 위성 DNA의 진화를 연구하고, 토마토 재배지 주변 잡초가 황화잎말림병의 역학에서 하는 역할을 조사합니다.",
-    "en": "Studies the evolution of geminiviruses and satellite DNAs and the role of weeds in tomato yellow leaf curl disease around production sites.",
-    "url": "https://gknu-virology-lab.still-bead-2421.chatgpt.site/#people",
-    "openAlex": "A5137873573",
-    "photo": "portraits/muhammad-amir-qureshi.png",
-    "photoCredit": "Muhammad Amir Qureshi · Frontiers Loop",
-    "photoUrl": "https://loop.frontiersin.org/people/1868917/overview",
-    "license": "CC BY",
-    "licenseUrl": "https://www.frontiersin.org/RegisteredUserConditions.aspx",
-    "profileHasPhoto": true
   },
   {
     "slug": "hsin-hung-yeh",
