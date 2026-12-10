@@ -98,9 +98,12 @@ function personCard(p) {
   if (p.photo) {
     const img = node('img', 'portrait');
     img.src = new URL(p.photo, import.meta.url);
-    img.alt = ''; img.width = 60; img.height = 65; img.loading = 'lazy';
-    img.addEventListener('error', () => img.replaceWith(initials), {once:true});
-    header.append(img);
+    img.alt = p.name; img.width = 88; img.height = 100; img.loading = 'lazy';
+    const source = link('', p.photoUrl, 'portrait-link');
+    source.setAttribute('aria-label', p.name + ' · ' + t('sourcePhoto'));
+    source.append(img);
+    img.addEventListener('error', () => source.replaceWith(initials), {once:true});
+    header.append(source);
   } else header.append(initials);
   const localName = language === 'ko' && p.nameKo;
   const title = node('h3', '', localName || p.name);
@@ -110,7 +113,7 @@ function personCard(p) {
   header.append(identity);
   const links = node('div', 'person-links');
   links.append(link(t(p.profileHasPhoto ? 'officialPhoto' : 'official') + ' ↗', p.url));
-  if (p.orcid) links.append(link('ORCID ↗', 'https://orcid.org/' + p.orcid));
+  if (p.orcid && p.url !== 'https://orcid.org/' + p.orcid) links.append(link('ORCID ↗', 'https://orcid.org/' + p.orcid));
   else if (p.openAlex) links.append(link('OpenAlex ↗', 'https://openalex.org/' + p.openAlex));
   article.append(header, node('p', 'bio', p[language]), links);
   if (p.photo && p.photoCredit) {

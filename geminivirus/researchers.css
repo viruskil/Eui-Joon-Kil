@@ -28,7 +28,8 @@
 .person+.person{border-top:1px solid #e1e6db;padding-top:1.25rem}
 .person-heading{display:flex;align-items:center;gap:1rem}
 .portrait,.initials{width:3.7rem;height:4.05rem;flex:none;border-radius:.2rem}
-.portrait{object-fit:cover;object-position:50% 30%;background:#edf1e6}
+.portrait-link{flex:none;display:block;max-width:30%}
+.portrait{display:block;width:5.5rem;max-width:100%;height:6.25rem;object-fit:contain;background:#f1f3ed}
 .initials{display:grid;place-items:center;font:1.28rem/1 var(--serif);letter-spacing:.045em;color:#355840;background:#e7eee0}
 .person h3{font:600 clamp(1.26rem,2.3vw,1.64rem)/1.22 var(--serif);letter-spacing:-.03em;margin:0 0 .25rem;overflow-wrap:anywhere}
 .person h3:lang(ko){font-family:var(--sans);font-weight:650}.roman{font:400 .9rem var(--sans);color:var(--muted);white-space:nowrap}
