@@ -374,7 +374,8 @@
     "ko": "고추 육종 자원의 황화잎말림병 저항성을 평가하고, 채소에 발생하는 바이러스병과 매개충을 조사합니다.",
     "en": "Evaluates yellow leaf curl resistance in pepper breeding material and investigates vegetable virus diseases and their insect vectors.",
     "url": "https://www.ncyu.edu.tw/dpm_eng/Contents?nodeId=26129",
-    "orcid": "0000-0002-7662-9329"
+    "orcid": "0000-0002-7662-9329",
+    "profileHasPhoto": true
   },
   {
     "slug": "chi-wei-tsai",
@@ -385,7 +386,8 @@
     "ko": "토마토 베고모바이러스와 가루이가 작물에서 어떻게 상호작용하는지 연구하며, 감염된 식물에서 매개충이 보이는 행동을 관찰합니다.",
     "en": "Studies interactions between tomato begomoviruses and whiteflies, including how the insects behave on infected plants.",
     "url": "https://entomol.ntu.edu.tw/en/News_Content_teacher_n_56040_sms_58518_s_62490.html",
-    "orcid": "0000-0002-3880-7251"
+    "orcid": "0000-0002-3880-7251",
+    "profileHasPhoto": true
   },
   {
     "slug": "xiao-wei-wang",
@@ -413,7 +415,8 @@
     "en": "Tracks cassava mosaic disease in Southeast Asia and assesses how consistently resistant cassava varieties yield in the field.",
     "url": "https://research.ku.ac.th/forest/Person.aspx?id=600107",
     "orcid": "0000-0002-5603-7844",
-    "openAlex": "A5065363607"
+    "openAlex": "A5065363607",
+    "profileHasPhoto": true
   },
   {
     "slug": "sedyo-hartono",
@@ -453,7 +456,8 @@
     "en": "Studies whiteflies in Bangladesh and the role of weeds in agricultural fields as hosts of viruses associated with leaf curl disease.",
     "url": "https://www.pstu.ac.bd/user-profile/158",
     "orcid": "0000-0003-1011-1903",
-    "openAlex": "A5125616693"
+    "openAlex": "A5125616693",
+    "profileHasPhoto": true
   },
   {
     "slug": "muhammad-mubin",
@@ -482,7 +486,12 @@
     "aliases": [
       "Enrique Moriones Alonso"
     ],
-    "profileHasPhoto": true
+    "profileHasPhoto": true,
+    "photo": "portraits/enrique-moriones.jpg",
+    "photoCredit": "IHSM La Mayora (UMA–CSIC) · 2020-06-01",
+    "photoUrl": "https://www.ihsm.csic.es/investigadores/1",
+    "license": "CSIC · reuse terms",
+    "licenseUrl": "https://www.csic.es/es/aviso-legal"
   },
   {
     "slug": "elvira-fiallo-olive",
