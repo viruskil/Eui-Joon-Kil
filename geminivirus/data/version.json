@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-11-26",
+  "asOf": "2026-12-13",
   "coverageStart": "2020-01-01",
-  "papers": 2971,
+  "papers": 3192,
   "source": "https://gknu-geminivirus-observatory.still-bead-2421.chatgpt.site/data/papers.json",
-  "jsonSha256": "721c958a3abc14309b856e995a237729e813283313f76f8e2ce8741a93093242",
-  "csvSha256": "3aa29fc2b20d8cae42311ce2c6e55b229fc2dbff4478eafc4bb2b1abcb6900b4",
-  "jsonGitBlob": "c42e266ab8a2b3e41c091b4a3c2fbcb4248bc318"
+  "jsonSha256": "39f5bae87981be749a302ad1a0bfbd5ee0a17c5747aa4eac26a0c56b431650cd",
+  "csvSha256": "1b8057cd398ed11cb06d3ffd76dabd63df635ea0d4f60091e9dde67448ad71a7",
+  "jsonGitBlob": "4ee9f637d6c70ad9b4611a6a9bf6fd6b1f370cb8"
 }
